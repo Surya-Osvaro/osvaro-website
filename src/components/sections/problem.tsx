@@ -93,30 +93,6 @@ export function Problem() {
             );
           })}
         </div>
-
-        {/* Quick Diagnostic Offer Bar */}
-        <div className="bg-[#1A1A1A] text-[#FAF8F4] rounded-2xl p-8 lg:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-          <div>
-            <span className="text-xs font-semibold tracking-wider text-[#A3BA7B] uppercase block mb-1">
-              Fixed-Fee Diagnostic
-            </span>
-            <h3 className="font-serif text-2xl lg:text-3xl text-[#FAF8F4]">
-              Identify the exact bottleneck costing your firm 15+ hours per week.
-            </h3>
-            <p className="text-xs sm:text-sm text-[#C8C2B7] mt-1">
-              We map your current casework workflow, test one automated intake sequence, and deliver actionable results. Engagements start from £1k/month.
-            </p>
-          </div>
-          <a
-            href={siteConfig.bookingUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-[#E5D78E] hover:bg-[#F0E4A0] px-7 text-sm font-semibold text-[#1A1A1A] transition-all"
-          >
-            Book a workflow diagnostic
-            <ArrowRight className="size-4" weight="bold" />
-          </a>
-        </div>
       </div>
     </section>
   );

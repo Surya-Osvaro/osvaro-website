@@ -61,17 +61,9 @@ export function FAQ() {
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-[34px] text-[#1A1A1A] leading-[1.15] mb-4">
               Your answers to popular questions.
             </h2>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
               Everything you need to know about our operational systems, UK GDPR safeguards, and caseworker support.
             </p>
-            <a
-              href={siteConfig.bookingUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex h-[38px] items-center justify-center rounded-full border border-[#1A1A1A] px-5 text-xs font-medium text-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-[#FAF8F4] transition-colors"
-            >
-              Book a workflow diagnostic
-            </a>
           </div>
 
           {/* Right Column Accordion List */}

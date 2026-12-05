@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { Navbar } from '@/components/navbar';
 import { Footer } from '@/components/footer';
-import { ProductSlideshow } from '@/components/product-frames/product-slideshow';
-import { WindowFrame } from '@/components/product-frames/window-frame';
+import { CaseReadinessShowcase } from '@/components/product-frames/case-readiness-showcase';
+import { siteConfig } from '@/lib/constants';
 import {
   CRFrame1,
   CRFrame2,
@@ -87,7 +87,9 @@ export default function CaseReadinessPage() {
                 </ul>
 
                 <a
-                  href="mailto:surya@osvaro.co.uk"
+                  href={siteConfig.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center bg-charcoal-900 text-sand-50 px-8 py-4 rounded-lg font-medium hover:bg-charcoal-800 transition-colors"
                 >
                   Book a Workflow Diagnostic
@@ -95,10 +97,9 @@ export default function CaseReadinessPage() {
               </div>
 
               <div className="w-full">
-                <ProductSlideshow
-                  frames={slideFrames}
-                  labels={slideLabels}
-                  interval={3000}
+                <CaseReadinessShowcase
+                  slideFrames={slideFrames}
+                  slideLabels={slideLabels}
                 />
               </div>
             </div>

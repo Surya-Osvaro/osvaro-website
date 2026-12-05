@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { ArrowRight } from '@phosphor-icons/react/dist/ssr';
 import { siteConfig } from '@/lib/constants';
+import { SeeDemoButton } from '@/components/demo-video-modal';
 
 export function Hero() {
   return (
@@ -55,6 +56,7 @@ export function Hero() {
                   Book a Workflow Diagnostic
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" weight="bold" />
                 </a>
+                <SeeDemoButton variant="hero" />
               </div>
             </div>
           </div>

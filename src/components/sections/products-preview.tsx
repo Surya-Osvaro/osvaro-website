@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { ArrowRight } from '@phosphor-icons/react';
+import { SeeDemoButton } from '@/components/demo-video-modal';
 import { siteConfig } from '@/lib/constants';
 import { CRFrame1 } from '@/components/product-frames/case-readiness-frames';
 import { SCFrame1 } from '@/components/product-frames/sponsor-compliance-frames';
@@ -79,13 +80,16 @@ export function ProductsPreview() {
                     </p>
                   </div>
 
-                  <Link
-                    href={product.href}
-                    className="inline-flex items-center gap-2 font-medium text-sm text-[#1A1A1A] hover:text-[#6B7F4E] transition-colors group"
-                  >
-                    Explore full workflow & interactive demo
-                    <ArrowRight className="size-4 group-hover:translate-x-1 transition-transform" />
-                  </Link>
+                  <div className="flex flex-wrap items-center gap-4">
+                    <Link
+                      href={product.href}
+                      className="inline-flex items-center gap-2 font-medium text-sm text-[#1A1A1A] hover:text-[#6B7F4E] transition-colors group"
+                    >
+                      Explore full workflow & interactive demo
+                      <ArrowRight className="size-4 group-hover:translate-x-1 transition-transform" />
+                    </Link>
+                    {index === 0 && <SeeDemoButton variant="inline" label="See the 60s Demo" />}
+                  </div>
                 </div>
 
                 {/* Compact Product Visual Preview: 5 Columns with sleek height cap */}
