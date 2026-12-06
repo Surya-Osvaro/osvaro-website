@@ -116,4 +116,3 @@ If you fix one thing in your pre-submission workflow this quarter, start where t
 
 *This article is for operational and workflow awareness and does not constitute formal legal advice.*
 
-**About the author:** Surya Vardhan is Founder & CEO at Osvaro, helping high-volume UK immigration firms systemise caseworker workflows, evidence intake, and sponsor compliance.

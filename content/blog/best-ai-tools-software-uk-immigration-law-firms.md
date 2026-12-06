@@ -125,4 +125,3 @@ If your caseworkers spend their week chasing evidence and rechecking figures, th
 
 *This article is for operational and workflow awareness and does not constitute formal legal advice.*
 
-**About the author:** Surya Vardhan is Founder & CEO at Osvaro, helping high-volume UK immigration firms systemise caseworker workflows, evidence intake, and sponsor compliance.

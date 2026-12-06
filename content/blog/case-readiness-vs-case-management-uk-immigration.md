@@ -130,4 +130,3 @@ Osvaro delivers the second layer through the Case Readiness Engine, part of an I
 
 *This article is for operational and workflow awareness and does not constitute formal legal advice. Salary thresholds, fees and funds requirements change, so confirm current figures on GOV.UK before relying on them.*
 
-**About the author:** Surya Vardhan is Founder & CEO at Osvaro, helping high-volume UK immigration firms systemise caseworker workflows, evidence intake, and sponsor compliance.
