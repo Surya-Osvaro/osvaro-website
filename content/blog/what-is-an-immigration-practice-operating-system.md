@@ -1,6 +1,6 @@
 ---
-title: "What Is an Immigration Practice Operating System?"
-description: "An Immigration Practice Operating System replaces generic case management with deterministic compliance checks built for UK immigration firms. Here's what that actually means."
+title: "What Is an Immigration Operating System? UK Firm Guide"
+description: "An immigration operating system checks client evidence against Home Office rules before fee earners see the file. Learn how it differs from case management."
 date: "2026-09-15"
 author: "Surya Vardhan"
 category: "Legal Tech"

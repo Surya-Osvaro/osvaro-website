@@ -1,6 +1,6 @@
 ---
-title: "ChatGPT for Immigration Law Firms: Where It Fails"
-description: "Where ChatGPT fails immigration law firms on Home Office financial evidence rules, and why deterministic validation has to run before generative AI."
+title: "ChatGPT for UK Immigration Law Firms: Where It Fails"
+description: "ChatGPT drafts emails well but misses Home Office rules: stale thresholds, arithmetic slips and no audit trail. See where UK firms should draw the line."
 date: "2026-09-20"
 author: "Surya Vardhan"
 category: "Legal Tech"

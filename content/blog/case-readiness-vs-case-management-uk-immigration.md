@@ -1,6 +1,6 @@
 ---
 title: "Case Readiness vs Case Management for UK Immigration Firms"
-description: "Case management stores files. Case readiness proves they can be filed. See how Osvaro's Case Readiness Engine checks UK immigration evidence first."
+description: "Your case management system stores files but does not check them. See how a readiness layer catches evidence defects before a fee earner opens the file."
 date: "2026-10-24"
 author: "Surya Vardhan"
 category: "Legal Tech"
