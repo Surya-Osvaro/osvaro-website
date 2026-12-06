@@ -53,10 +53,10 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-3 text-sm md:text-base text-[#4A4A4A] leading-relaxed">
                 <p>
-                  I built Osvaro on a strict engineering rule: deterministic checks must run before generative AI. Statutory UKVI thresholds, 28-day financial math, and document completeness should never depend on an LLM guessing.
+                  My goal with Osvaro is straightforward: modernise UK immigration practices without replacing the lawyer. Technology should absorb the repetitive chasing, checking, and admin, leaving solicitors free to do the work they actually trained for.
                 </p>
                 <p>
-                  Firms work directly with me from onboarding through production. Every system runs strictly as a UK GDPR Article 28 Data Processor, hosted in London (eu-west-2), with zero model training on client files.
+                  Our core principle is simple: software does the heavy lifting, and qualified professionals keep final judgment. Every system is built directly with partner firms, grounded in UK regulatory discipline, and designed to make practice teams calmer, faster, and more profitable.
                 </p>
               </div>
 
