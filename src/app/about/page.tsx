@@ -1,7 +1,8 @@
 import { Navbar } from '@/components/navbar';
 import { Footer } from '@/components/footer';
 import { Metadata } from 'next';
-import { ArrowRight, Eye, Brain, Handshake } from '@phosphor-icons/react/dist/ssr';
+import { ArrowRight, Eye, Brain, Handshake, LinkedinLogo, EnvelopeSimple } from '@phosphor-icons/react/dist/ssr';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -17,7 +18,7 @@ export default function AboutPage() {
       <section className="pt-32 pb-16 px-6 md:px-12 lg:px-24 max-w-5xl mx-auto w-full flex-grow">
         <h1 className="font-serif text-5xl md:text-6xl text-[#1A1A1A] mb-12">About Osvaro</h1>
         
-        <div className="prose prose-lg max-w-3xl mb-24">
+        <div className="prose prose-lg max-w-3xl mb-16">
           <p className="text-xl text-[#4A4A4A] leading-relaxed mb-6 font-medium">
             Osvaro was built with a simple conviction: UK immigration firms deserve better operational infrastructure.
           </p>
@@ -28,6 +29,60 @@ export default function AboutPage() {
             Osvaro bridges this gap with AI-powered operating systems tailored to immigration workflows. We help immigration firms turn high-volume, repetitive casework into controlled, measurable, continuously improving operations.
           </p>
         </div>
+
+        {/* Founder Profile */}
+        <section className="mb-24 rounded-2xl border border-[#E5DFD3] bg-[#F5F0E8] p-8 md:p-10">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+            <div className="md:col-span-4">
+              <Image
+                src="/images/surya-vardhan.png"
+                alt="Surya Vardhan, Founder and CEO of Osvaro"
+                width={480}
+                height={480}
+                className="w-full aspect-square object-cover rounded-2xl border border-[#E5DFD3]"
+                priority
+              />
+            </div>
+
+            <div className="md:col-span-8">
+              <span className="inline-block text-xs font-medium uppercase tracking-wider text-[#6B7F4E] mb-2">
+                Founder &amp; Systems Architect
+              </span>
+              <h2 className="font-serif text-3xl text-[#1A1A1A] mb-4">
+                Surya Vardhan
+              </h2>
+              <div className="space-y-3 text-sm md:text-base text-[#4A4A4A] leading-relaxed">
+                <p>
+                  I built Osvaro on a strict engineering rule: deterministic checks must run before generative AI. Statutory UKVI thresholds, 28-day financial math, and document completeness should never depend on an LLM guessing.
+                </p>
+                <p>
+                  Firms work directly with me from onboarding through production. Every system runs strictly as a UK GDPR Article 28 Data Processor, hosted in London (eu-west-2), with zero model training on client files.
+                </p>
+              </div>
+
+              <div className="mt-6 flex items-center gap-3">
+                <a
+                  href="https://www.linkedin.com/in/surya-vardhan-osvaro/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Surya Vardhan on LinkedIn"
+                  title="LinkedIn"
+                  className="inline-flex size-10 items-center justify-center rounded-full border border-[#E5DFD3] bg-[#FAF8F4] text-[#1A1A1A] hover:border-[#6B7F4E] hover:text-[#263329] transition-colors"
+                >
+                  <LinkedinLogo weight="fill" className="size-4 text-[#0A66C2]" />
+                </a>
+                <a
+                  href="mailto:surya@osvaro.co.uk"
+                  aria-label="Email Surya Vardhan"
+                  title="surya@osvaro.co.uk"
+                  className="inline-flex size-10 items-center justify-center rounded-full border border-[#E5DFD3] bg-[#FAF8F4] text-[#1A1A1A] hover:border-[#6B7F4E] hover:text-[#263329] transition-colors"
+                >
+                  <EnvelopeSimple weight="fill" className="size-4 text-[#263329]" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <div className="mb-24">
           <h2 className="font-serif text-3xl text-[#1A1A1A] mb-10">Our Values</h2>

@@ -3,6 +3,7 @@ import { Footer } from '@/components/footer';
 import { getAllPosts, getPostBySlug } from '@/lib/blog';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Clock, LinkedinLogo, PlayCircle, User } from '@phosphor-icons/react/dist/ssr';
 import { MDXRemote } from 'next-mdx-remote/rsc';
@@ -196,9 +197,13 @@ export default function BlogPostPage({ params }: Props) {
         {/* Author Box */}
         <section className="mt-8 rounded-2xl border border-[#E5DFD3] bg-[#F5F0E8] p-6 md:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
           <div className="flex items-start gap-4">
-            <div className="flex size-12 shrink-0 items-center justify-center rounded-full bg-[#263329] font-serif text-lg text-[#FAF8F4]">
-              SV
-            </div>
+            <Image
+              src="/images/surya-vardhan.png"
+              alt={post.author}
+              width={48}
+              height={48}
+              className="size-12 shrink-0 rounded-full object-cover border border-[#E5DFD3]"
+            />
             <div>
               <div className="flex flex-wrap items-baseline gap-x-2">
                 <h3 className="font-serif text-lg text-[#1A1A1A]">
